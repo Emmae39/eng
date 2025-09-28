@@ -1,0 +1,40 @@
+<html lang="en">
+    <head>
+        <title>Word list</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <link rel="stylesheet" href="simulator.css" />
+        <script type="module" src="script.js"></script>
+    </head>
+    <body>
+        <main class="page_add_del">
+            <nav>
+                <ul>
+                    <li>
+                        <button class="button_add_del" id="add_btn">Добавить</button>
+                    </li>
+                    <div class="modal" id="add_modal">
+                        <div class="modal_content">
+                            <span class="close">&times;</span>
+                            <h3>Добавить новое слово</h3>
+                            <label for="new-english-word">Английское слово:</label> 
+                            <input type="text" id="new-english-word" placeholder="Введите английское слово">
+                            <label for="new-russian-word">Русский перевод:</label> 
+                            <input type="text" id="new-russian-word" placeholder="Введите перевод"> 
+                            <button id="submit-word">ДОБАВИТЬ</button> 
+                            <button id="cancel-add">ОТМЕНА</button>
+                        </div>
+                    </div>
+                    <li><button class="button_add_del" id="delete_btn">Удалить</button></li>
+                </ul>
+            </nav>
+            <div class="list_word">
+                <ol start="1">
+                    <li><label><input type="checkbox" class="flags"/>Слово 1</label></li>
+                    <li><label><input type="checkbox" class="flags"/>Слово 2</label></li>
+                    <li><label><input type="checkbox" class="flags"/>Слово 3</label></li>
+                </ol>
+            </div>
+        </main>
+    </body>
+</html>
